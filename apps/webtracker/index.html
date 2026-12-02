@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LS1HEFNPZ8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LS1HEFNPZ8');
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebTracker – Web Change Alert | Monitor Any Website</title>
+    <meta name="description" content="Monitor any website for changes. Get instant alerts, clear New & Removed notes, screenshots, and full offline pages right inside the app. No account needed.">
+    <meta property="og:title" content="WebTracker – Web Change Alert | Monitor Any Website">
+    <meta property="og:description" content="Monitor any website for changes. Get instant alerts, clear New & Removed notes, screenshots, and full offline pages right inside the app. No account needed.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../../assets/webtracker/wt-feature.png">
+    <link rel="icon" type="image/png" href="../../assets/logos/tbone-apps.png">
+    <link rel="apple-touch-icon" href="../../assets/logos/tbone-apps.png">
+    <link rel="stylesheet" href="../../assets/styles.css?v=gold-20261012">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "WebTracker - Web Change Alert",
+      "description": "Monitor any website for changes with instant alerts, clear New & Removed summaries, built-in ad blocking, and full offline webpage snapshots. No account needed.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android"
+    }
+    </script>
+    <style>
+      .wt-hero { position: relative; overflow: hidden; }
+      .wt-hero::before {
+        content: "";
+        position: absolute;
+        inset: -120px 50% auto;
+        transform: translateX(-50%);
+        width: min(920px, 120vw);
+        height: 520px;
+        background: radial-gradient(ellipse at center, rgba(212, 175, 55, 0.22) 0%, rgba(212, 175, 55, 0.06) 45%, transparent 72%);
+        pointer-events: none;
+        z-index: 0;
+      }
+      .wt-hero .page-hero-inner { max-width: 1040px; position: relative; z-index: 1; padding-block: 56px 64px; }
+      .wt-brandrow { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 20px; }
+      .wt-brandrow img { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 0 32px var(--gold-glow); border: 1px solid rgba(212, 175, 55, 0.40); }
+      .wt-brandrow span { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: 0.01em; }
+      .wt-hero h1 { font-size: clamp(1.9rem, 4.4vw, 3.2rem); line-height: 1.12; margin: 0 auto; max-width: 820px; }
+      .wt-hero .wt-tagline { max-width: 660px; margin: 18px auto 0; font-size: 1.12rem; color: var(--muted); line-height: 1.55; }
+
+      .wt-pills {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin: 26px auto 0;
+      }
+      .wt-pill {
+        padding: 7px 14px;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: #f3d97e;
+        background: rgba(212, 175, 55, 0.09);
+        border: 1px solid rgba(212, 175, 55, 0.28);
+        letter-spacing: 0.01em;
+      }
+
+      .wt-hero .store-row { margin-top: 30px; justify-content: center; }
+
+      .wt-hero-showcase {
+        position: relative;
+        margin: 48px auto 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .wt-hero-showcase::before {
+        content: "";
+        position: absolute;
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(212, 175, 55, 0.22) 0%, transparent 70%);
+        filter: blur(18px);
+        pointer-events: none;
+      }
+      .wt-hero-showcase img {
+        position: relative;
+        display: block;
+        width: min(320px, 78vw);
+        height: auto;
+        border-radius: 28px;
+        border: 1px solid rgba(212, 175, 55, 0.34);
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65), 0 0 48px rgba(212, 175, 55, 0.16);
+      }
+
+      #features .feature-row {
+        padding-block: 56px;
+        border-top: 1px solid var(--hairline);
+      }
+      #features .feature-art img {
+        width: min(300px, 76vw);
+        height: auto;
+        border-radius: 24px;
+        border: 1px solid rgba(212, 175, 55, 0.28);
+        box-shadow: 0 22px 54px rgba(0, 0, 0, 0.58), 0 0 32px rgba(212, 175, 55, 0.12);
+        transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+      }
+      #features .feature-art img:hover {
+        transform: translateY(-4px);
+        border-color: rgba(212, 175, 55, 0.50);
+        box-shadow: 0 28px 64px rgba(0, 0, 0, 0.68), 0 0 44px rgba(212, 175, 55, 0.20);
+      }
+
+      .wt-cta { text-align: center; padding-block: 64px 80px; border-top: 1px solid var(--hairline); }
+      .wt-cta h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 0 0 12px; }
+      .wt-cta p { color: var(--muted); margin: 0 0 18px; }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="../../" aria-label="Tbone Apps home">
+          <img class="brand-mark" src="../../assets/logos/tbone-apps.png" alt="" aria-hidden="true">
+          <span>Tbone Apps</span>
+        </a>
+        <div class="nav-links">
+          <a href="../../">Home</a>
+          <a href="../../#focus-feed">Apps</a>
+          <a href="../../privacy-policy/webtracker/">Privacy Policy</a>
+          <a href="../../contact/">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero wt-hero">
+        <div class="container page-hero-inner">
+          <div class="wt-brandrow">
+            <img src="../../assets/webtracker/wt-icon.png" alt="WebTracker app icon">
+            <span>WebTracker</span>
+          </div>
+          <h1>Monitor any website for changes. Never miss an update.</h1>
+          <p class="wt-tagline">Paste any URL, choose how often to check, and get instant alerts with clean New &amp; Removed notes, a screenshot preview, and the full webpage saved offline right inside the app.</p>
+
+          <div class="wt-pills" aria-label="Key highlights">
+            <span class="wt-pill">No Account Needed</span>
+            <span class="wt-pill">Built-in Ad &amp; Popup Blocker</span>
+            <span class="wt-pill">Full Offline Webpages</span>
+            <span class="wt-pill">Google Backup &amp; Restore</span>
+          </div>
+
+          <div class="store-row">
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.tbone.webpagewatcher" target="_blank" rel="noopener">
+              Get it on Google Play
+            </a>
+          </div>
+
+          <div class="wt-hero-showcase">
+            <img src="../../assets/webtracker/wt-home.png" alt="WebTracker homepage showing tracked websites">
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="feature-row">
+            <div class="feature-copy">
+              <p class="section-kicker">Easy to add &amp; schedule</p>
+              <h2>Paste a URL &amp; pick your check interval</h2>
+              <p>Add any webpage in seconds — just paste the link, give it a name, and choose how many minutes between automatic checks. Want an instant update? Tap refresh for a manual check whenever you like.</p>
+            </div>
+            <div class="feature-art">
+              <img src="../../assets/webtracker/wt-add.png" alt="Track a webpage screen with URL paste and check interval">
+            </div>
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-copy">
+              <p class="section-kicker">Clear, tidy notes</p>
+              <h2>See what's new &amp; what's removed at a glance</h2>
+              <p>Every detected change is neatly organized into clear <strong>New</strong> and <strong>Removed</strong> bullet points alongside a screenshot preview. Built-in ad and popup blocking stops website ads from triggering false alerts.</p>
+            </div>
+            <div class="feature-art">
+              <img src="../../assets/webtracker/wt-updates.png" alt="Clear New and Removed bullet notes with website preview">
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-copy">
+              <p class="section-kicker">Offline snapshots</p>
+              <h2>Whole webpage downloaded inside the app</h2>
+              <p>When a page changes, WebTracker downloads the entire webpage right inside the app so you can read the exact update offline anytime — even if the live site changes again later.</p>
+            </div>
+            <div class="feature-art">
+              <img src="../../assets/webtracker/wt-offline.png" alt="Full downloaded webpage viewed offline inside WebTracker">
+            </div>
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-copy">
+              <p class="section-kicker">Private by design</p>
+              <h2>No account needed — with optional Google Backup &amp; Restore</h2>
+              <p>Your tracked webpages stay right on your device with no sign-up required. Optional Google Backup &amp; Restore lets you safely carry your tracked websites and settings over if you switch phones.</p>
+            </div>
+            <div class="feature-art">
+              <img src="../../assets/webtracker/wt-home.png" alt="WebTracker organized homepage grid">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wt-cta">
+        <div class="container">
+          <h2>Ready to stop checking websites by hand?</h2>
+          <p>Download WebTracker on Google Play and let it watch your pages for you.</p>
+          <div class="store-row" style="justify-content: center;">
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.tbone.webpagewatcher" target="_blank" rel="noopener">
+              Get it on Google Play
+            </a>
+          </div>
+          <p style="margin-top: 20px; font-size: 0.9rem;">
+            <a href="../../privacy-policy/webtracker/">Read the WebTracker Privacy Policy</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../../" aria-label="Tbone Apps home">
+            <img class="brand-mark" src="../../assets/logos/tbone-apps.png" alt="" aria-hidden="true">
+            <span>Tbone Apps</span>
+          </a>
+          <p>Apps for a safer, more focused digital life.</p>
+        </div>
+        <div class="footer-links" aria-label="Footer navigation">
+          <a href="../../#focus-feed">Apps</a>
+          <a href="../../privacy-policy/webtracker/">Privacy Policy</a>
+          <a href="../../contact/">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
