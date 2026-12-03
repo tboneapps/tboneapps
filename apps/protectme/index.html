@@ -31,34 +31,143 @@
     }
     </script>
     <style>
-      .pm-hero .page-hero-inner { max-width: 980px; }
-      .pm-top-banner {
+      .pm-flagship-wrap {
+        padding: 36px 20px 24px;
+      }
+      .pm-flagship {
+        position: relative;
         display: grid;
-        grid-template-columns: auto 1fr;
+        grid-template-columns: 1.12fr 0.88fr;
         align-items: center;
-        gap: 48px;
-        padding: 52px 64px;
+        gap: 40px;
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 52px 52px;
+        border-radius: 28px;
         background:
-          radial-gradient(circle at 24% 50%, rgba(212, 175, 55, 0.24), transparent 52%),
-          linear-gradient(135deg, #0d0a06 0%, #070503 100%);
+          radial-gradient(ellipse at 76% 50%, rgba(212, 175, 55, 0.24), transparent 58%),
+          radial-gradient(ellipse at 20% 20%, rgba(212, 175, 55, 0.12), transparent 55%),
+          linear-gradient(145deg, rgba(26, 20, 11, 0.96), rgba(9, 7, 4, 0.99));
+        border: 1px solid rgba(212, 175, 55, 0.36);
+        box-shadow: 0 32px 90px rgba(0, 0, 0, 0.68), 0 0 70px rgba(212, 175, 55, 0.15), inset 0 1px 0 rgba(245, 215, 110, 0.26);
+        overflow: hidden;
       }
-      .pm-top-banner img {
-        width: 220px;
-        height: 220px;
-        border-radius: 44px;
-        box-shadow: 0 0 70px rgba(212, 175, 55, 0.32), 0 20px 50px rgba(0, 0, 0, 0.6);
+      .pm-flagship-copy {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
       }
-      .pm-top-banner-text h2 {
-        font-size: clamp(2.4rem, 5vw, 3.8rem);
-        margin: 0 0 14px;
-        line-height: 1.05;
+      .pm-flagship-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+      .pm-flagship-brand img {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        border: 1px solid rgba(212, 175, 55, 0.42);
+        box-shadow: 0 0 28px rgba(212, 175, 55, 0.34);
+      }
+      .pm-flagship-brand span {
+        font-family: var(--font-display);
+        font-size: 1.45rem;
+        font-weight: 700;
         color: #f5d76e;
+        letter-spacing: 0.02em;
       }
-      .pm-top-banner-text p {
-        font-size: clamp(1.2rem, 2.2vw, 1.65rem);
-        margin: 0;
-        color: #e6dfd1;
-        line-height: 1.35;
+      .pm-flagship-copy h1 {
+        font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+        line-height: 1.08;
+        margin: 0 0 18px;
+        color: #fff;
+        text-wrap: balance;
+      }
+      .pm-flagship-copy h1 .gold-word {
+        background: linear-gradient(90deg, #fff1b8 0%, #f5d76e 45%, #d4af37 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .pm-free-proud {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 26px;
+        margin: 0 0 20px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, #ffe792 0%, #f5d76e 45%, #c99a22 100%);
+        color: #120d05;
+        font-family: var(--font-body);
+        font-size: clamp(1rem, 1.8vw, 1.25rem);
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        box-shadow: 0 10px 34px rgba(212, 175, 55, 0.45), 0 0 0 1px rgba(255, 244, 200, 0.45);
+      }
+      .pm-flagship-tagline {
+        font-size: clamp(1.08rem, 1.9vw, 1.32rem);
+        font-weight: 600;
+        color: #f1ece0;
+        margin: 0 0 8px;
+      }
+      .pm-flagship-sub {
+        color: var(--soft);
+        font-size: 0.94rem;
+        margin: 0 0 24px;
+      }
+
+      /* 3-card fanned screenshot deck on the right */
+      .pm-deck {
+        position: relative;
+        height: 410px;
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
+      }
+      .pm-deck img {
+        position: absolute;
+        width: 178px;
+        height: auto;
+        border-radius: 22px;
+        border: 1px solid rgba(212, 175, 55, 0.36);
+        box-shadow: 0 24px 56px rgba(0, 0, 0, 0.7), 0 0 32px rgba(212, 175, 55, 0.16);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      }
+      .pm-deck img:nth-child(1) {
+        left: 2%;
+        top: 46px;
+        transform: rotate(-12deg);
+        z-index: 1;
+        opacity: 0.9;
+      }
+      .pm-deck img:nth-child(2) {
+        left: 26%;
+        top: 12px;
+        transform: rotate(-1deg);
+        z-index: 3;
+      }
+      .pm-deck img:nth-child(3) {
+        right: 2%;
+        top: 52px;
+        transform: rotate(12deg);
+        z-index: 2;
+        clip-path: inset(5% 5.5% round 18px);
+      }
+      .pm-flagship:hover .pm-deck img:nth-child(1) { transform: rotate(-15deg) translate(-6px, -4px); }
+      .pm-flagship:hover .pm-deck img:nth-child(2) { transform: rotate(0deg) translateY(-8px) scale(1.03); }
+      .pm-flagship:hover .pm-deck img:nth-child(3) { transform: rotate(15deg) translate(6px, -4px); }
+
+      @media (max-width: 900px) {
+        .pm-flagship {
+          grid-template-columns: 1fr;
+          padding: 36px 22px 32px;
+          gap: 32px;
+        }
+        .pm-deck { height: 340px; max-width: 330px; }
+        .pm-deck img { width: 146px; }
       }
 
       /* Animated 2-section Mobile / Windows segmented toggle */
@@ -186,34 +295,37 @@
     </header>
 
     <main id="main">
-      <div class="hero-banner">
-        <div class="hero-banner-inner pm-top-banner">
-          <img src="../../assets/logos/protectme.png" width="512" height="512" fetchpriority="high" decoding="async" alt="ProtectMe shield logo">
-          <div class="pm-top-banner-text">
-            <h2>ProtectMe</h2>
-            <p>The best 100% free app blocker.</p>
-          </div>
-        </div>
-      </div>
-
-      <section class="page-hero centered pm-hero">
-        <div class="container page-hero-inner">
-          <p class="section-kicker">ProtectMe · Coming Soon · 100% Free</p>
-          <h1>Lock out distractions. Stay in control.</h1>
-          <p class="pm-lede">Choose your platform below to explore ProtectMe on Mobile (Android) or Windows.</p>
-
-          <div class="pm-switcher-wrap">
-            <div class="pm-switcher" role="tablist" aria-label="Choose platform" data-active="mobile">
-              <span class="pm-switcher-thumb" aria-hidden="true"></span>
-              <button class="pm-switch-btn" type="button" role="tab" id="tab-mobile" aria-selected="true" aria-controls="panel-mobile" data-platform="mobile">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10v14z"/></svg>
-                Mobile
-              </button>
-              <button class="pm-switch-btn" type="button" role="tab" id="tab-windows" aria-selected="false" aria-controls="panel-windows" data-platform="windows">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
-                Windows
-              </button>
+      <section class="pm-flagship-wrap">
+        <div class="pm-flagship">
+          <div class="pm-flagship-copy">
+            <div class="pm-flagship-brand">
+              <img src="../../assets/logos/protectme.png" width="512" height="512" fetchpriority="high" decoding="async" alt="ProtectMe shield logo">
+              <span>ProtectMe</span>
             </div>
+            <h1>The <span class="gold-word">Best</span> App Blocker.</h1>
+            <div class="pm-free-proud">100% Free · Coming Soon</div>
+            <p class="pm-flagship-tagline">The only app blocker you'll ever need.</p>
+            <p class="pm-flagship-sub">Android &amp; Windows · No ads · No accounts · 100% on-device privacy</p>
+
+            <div class="pm-switcher-wrap" style="margin-top: 4px;">
+              <div class="pm-switcher" role="tablist" aria-label="Choose platform" data-active="mobile">
+                <span class="pm-switcher-thumb" aria-hidden="true"></span>
+                <button class="pm-switch-btn" type="button" role="tab" id="tab-mobile" aria-selected="true" aria-controls="panel-mobile" data-platform="mobile">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10v14z"/></svg>
+                  Mobile
+                </button>
+                <button class="pm-switch-btn" type="button" role="tab" id="tab-windows" aria-selected="false" aria-controls="panel-windows" data-platform="windows">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
+                  Windows
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pm-deck" aria-hidden="true">
+            <img src="../../assets/protectme/pm-android-2.png" alt="">
+            <img src="../../assets/protectme/pm-android-1.png" alt="">
+            <img src="../../assets/protectme/pm-win-protected.jpg" alt="">
           </div>
         </div>
       </section>
