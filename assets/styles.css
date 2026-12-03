@@ -1169,6 +1169,23 @@ h3 {
   .screenshot-grid { grid-template-columns: 1fr; }
 }
 
+.feature-row .feature-text {
+  text-align: center;
+}
+
+.feature-row .feature-eyebrow {
+  justify-content: center;
+}
+
+.feature-row .feature-text h2 {
+  text-wrap: balance;
+}
+
+.feature-row .feature-text p {
+  margin-inline: auto;
+  max-width: 520px;
+}
+
 .card-stack {
   position: relative;
   width: 100%;
@@ -1202,7 +1219,24 @@ h3 {
 .card-stack.stack-3 img:nth-child(3) { left: 56%; top: 40px; transform: rotate(11deg); z-index: 3; }
 
 @media (max-width: 760px) {
-  .card-stack { max-width: 300px; height: 380px; }
+  .feature-row .feature-text {
+  text-align: center;
+}
+
+.feature-row .feature-eyebrow {
+  justify-content: center;
+}
+
+.feature-row .feature-text h2 {
+  text-wrap: balance;
+}
+
+.feature-row .feature-text p {
+  margin-inline: auto;
+  max-width: 520px;
+}
+
+.card-stack { max-width: 300px; height: 380px; }
   .card-stack img { width: 150px; }
   .card-stack.stack-3 img:nth-child(1) { left: 0; top: 60px; }
   .card-stack.stack-3 img:nth-child(2) { left: 26%; top: 10px; }
