@@ -114,9 +114,16 @@
         margin: 0 0 8px;
       }
       .pm-flagship-sub {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 14px;
         color: var(--soft);
-        font-size: 0.94rem;
+        font-size: 0.9rem;
         margin: 0 0 24px;
+      }
+      .pm-flagship-sub span {
+        white-space: nowrap;
       }
 
       /* 3-card fanned screenshot deck on the right */
@@ -330,7 +337,12 @@
             <h1>The <span class="gold-word">Best</span> App Blocker.</h1>
             <div class="pm-free-proud">100% Free · Coming Soon</div>
             <p class="pm-flagship-tagline">The only app blocker you'll ever need.</p>
-            <p class="pm-flagship-sub">Android &amp; Windows · No ads · No accounts · 100% on-device privacy</p>
+            <p class="pm-flagship-sub">
+              <span>Android &amp; Windows</span>
+              <span>No Ads</span>
+              <span>No Accounts</span>
+              <span>100% On-Device Privacy</span>
+            </p>
 
             <div class="pm-switcher-wrap" style="margin-top: 4px;">
               <div class="pm-switcher" role="tablist" aria-label="Choose platform" data-active="mobile">
