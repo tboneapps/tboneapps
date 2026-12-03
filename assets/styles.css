@@ -411,6 +411,183 @@ h3 {
   }
 }
 
+/* ProtectMe Flagship Promo Banner */
+.pm-banner-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 44px;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: 48px 52px;
+  border-radius: 28px;
+  background:
+    radial-gradient(ellipse at 78% 50%, rgba(212, 175, 55, 0.22), transparent 62%),
+    linear-gradient(145deg, rgba(28, 21, 12, 0.96), rgba(11, 8, 5, 0.98));
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.62), 0 0 60px rgba(212, 175, 55, 0.14), inset 0 1px 0 rgba(245, 215, 110, 0.24);
+  overflow: hidden;
+}
+
+.pm-banner-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.pm-banner-pill {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f5d76e;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+}
+
+.pm-banner-pill-solid {
+  color: #120d05;
+  background: linear-gradient(135deg, #f5d76e, #d4af37);
+  border-color: transparent;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+}
+
+.pm-banner-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pm-banner-brand img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.28);
+}
+
+.pm-banner-brand span {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f5d76e;
+  letter-spacing: 0.02em;
+}
+
+.pm-banner-copy h2 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.1;
+  margin: 0 0 16px;
+  color: #fff;
+  text-wrap: balance;
+}
+
+.pm-banner-copy h2 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #f5d76e, #d4af37);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.pm-banner-sub {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0 0 12px;
+}
+
+.pm-banner-meta {
+  color: var(--soft);
+  font-size: 0.9rem;
+  margin: 0 0 26px;
+}
+
+.pm-banner-visual {
+  position: relative;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pm-banner-shot {
+  position: absolute;
+  width: 175px;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65), 0 0 30px rgba(212, 175, 55, 0.16);
+  transition: transform 0.3s ease;
+}
+
+.pm-banner-shot-back {
+  left: 10%;
+  top: 18px;
+  transform: rotate(-7deg);
+  opacity: 0.9;
+}
+
+.pm-banner-shot-front {
+  right: 8%;
+  top: 6px;
+  transform: rotate(5deg);
+  z-index: 2;
+}
+
+.pm-banner-card:hover .pm-banner-shot-front {
+  transform: rotate(3deg) translateY(-6px);
+}
+
+.pm-banner-card:hover .pm-banner-shot-back {
+  transform: rotate(-9deg) translateY(-4px);
+}
+
+@media (max-width: 860px) {
+  .pm-banner-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 36px 24px 32px;
+    gap: 32px;
+  }
+
+  .pm-banner-badges,
+  .pm-banner-brand {
+    justify-content: center;
+  }
+
+  .pm-banner-sub,
+  .pm-banner-meta {
+    margin-inline: auto;
+  }
+
+  .pm-banner-visual {
+    height: 300px;
+    max-width: 320px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .pm-banner-shot {
+    width: 148px;
+  }
+
+  .pm-banner-shot-back {
+    left: 4%;
+  }
+
+  .pm-banner-shot-front {
+    right: 4%;
+  }
+}
+
 .mission-list li {
   display: grid;
   grid-template-columns: 24px 1fr;
