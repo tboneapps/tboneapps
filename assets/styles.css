@@ -496,14 +496,19 @@ h3 {
 }
 
 .pm-banner-copy h2 {
-  font-size: clamp(2rem, 3.6vw, 2.9rem);
-  line-height: 1.1;
+  font-size: clamp(1.55rem, 3.2vw, 2.7rem);
+  line-height: 1.16;
   margin: 0 0 16px;
   color: #fff;
-  text-wrap: balance;
+}
+
+.pm-banner-copy h2 .pm-banner-line1 {
+  display: block;
+  white-space: nowrap;
 }
 
 .pm-banner-copy h2 em {
+  display: block;
   font-style: normal;
   background: linear-gradient(90deg, #f5d76e, #d4af37);
   -webkit-background-clip: text;
