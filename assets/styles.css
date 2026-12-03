@@ -496,28 +496,28 @@ h3 {
 }
 
 .pm-banner-copy h2 {
-  font-size: clamp(1.5rem, 3.1vw, 2.55rem);
-  line-height: 1.15;
-  margin: 0 0 18px;
+  font-size: clamp(1.65rem, 3.3vw, 2.7rem);
+  line-height: 1.12;
+  margin: 0;
   color: #fff;
 }
 
 .pm-banner-copy h2 .pm-banner-line1 {
   display: block;
   white-space: nowrap;
-  margin-bottom: 10px;
 }
 
 .pm-banner-copy h2 em {
   display: block;
-  font-size: clamp(2.15rem, 4.5vw, 3.45rem);
-  line-height: 1.06;
+  margin-block: 16px;
+  font-size: clamp(2.35rem, 4.8vw, 3.65rem);
+  line-height: 1.05;
   font-style: normal;
   background: linear-gradient(90deg, #fff1b8 0%, #f5d76e 48%, #d4af37 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 22px rgba(212, 175, 55, 0.32));
+  filter: drop-shadow(0 0 24px rgba(212, 175, 55, 0.34));
 }
 
 .pm-banner-sub {
