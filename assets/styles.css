@@ -571,8 +571,9 @@ h3 {
 }
 
 .apps-grid-two {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 900px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1160px;
+  gap: 28px;
   margin-inline: auto;
 }
 
@@ -587,17 +588,40 @@ h3 {
 
 .app-card-square {
   position: relative;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: auto;
   min-height: 0;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   text-align: center;
-  gap: 20px;
-  padding: 32px 24px 28px;
+  gap: 18px;
+  padding: 32px 26px 28px;
+  border-radius: 20px;
+  background: linear-gradient(165deg, rgba(30, 23, 14, 0.92), rgba(14, 11, 8, 0.96));
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(245, 215, 110, 0.14);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.app-card-square:hover {
+  transform: translateY(-6px);
+  border-color: rgba(212, 175, 55, 0.52);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.58), 0 0 32px rgba(212, 175, 55, 0.14), inset 0 1px 0 rgba(245, 215, 110, 0.28);
+}
+
+.app-card-square h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.app-card-square p {
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.55;
 }
 
 .app-card-square .button {
   align-self: center;
+  margin-top: 6px;
 }
 
 .app-card-square h2::before {
@@ -605,11 +629,12 @@ h3 {
 }
 
 .app-card-icon {
-  width: 84px;
-  height: 84px;
+  width: 72px;
+  height: 72px;
   border-radius: 18px;
   object-fit: cover;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 24px rgba(212, 175, 55, 0.14);
 }
 
 .store-row {
