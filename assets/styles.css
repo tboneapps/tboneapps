@@ -253,17 +253,17 @@ body.home .page-stars {
 
 @media (min-width: 768px) {
   .hero-image {
-    max-height: 46vh;
+    max-height: 66vh;
     width: auto;
-    max-width: 100%;
+    max-width: min(960px, 90vw);
     margin-inline: auto;
     object-fit: contain;
-    border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 50px rgba(212, 175, 55, 0.35), 0 0 0 1px rgba(212, 175, 55, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 60px rgba(212, 175, 55, 0.35), 0 0 0 1px rgba(212, 175, 55, 0.28);
   }
 
   .hero-content {
-    padding-block: 40px 48px;
+    padding-block: 28px 40px;
   }
 
   body.home .page-stars {
