@@ -549,6 +549,7 @@ h3 {
   top: 6px;
   transform: rotate(5deg);
   z-index: 2;
+  clip-path: inset(5% 5.5% round 18px);
 }
 
 .pm-banner-card:hover .pm-banner-shot-front {
@@ -1166,7 +1167,7 @@ h3 {
   position: relative;
   width: 100%;
   max-width: 360px;
-  height: 340px;
+  height: 450px;
   margin: 0 auto;
 }
 
@@ -1195,7 +1196,7 @@ h3 {
 .card-stack.stack-3 img:nth-child(3) { left: 56%; top: 40px; transform: rotate(11deg); z-index: 3; }
 
 @media (max-width: 760px) {
-  .card-stack { max-width: 300px; height: 260px; }
+  .card-stack { max-width: 300px; height: 380px; }
   .card-stack img { width: 150px; }
   .card-stack.stack-3 img:nth-child(1) { left: 0; top: 60px; }
   .card-stack.stack-3 img:nth-child(2) { left: 26%; top: 10px; }
