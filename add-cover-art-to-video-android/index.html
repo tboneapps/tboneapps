@@ -33,31 +33,31 @@
           "name": "How do I add cover art to a video on Android?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open VidTag (or share a video straight from your gallery or file manager), pick the photo you want as cover art, optionally edit the title, year, or description metadata, and tap save. VidTag embeds the cover art directly into the video file."
+            "text": "Open VidTag or share a video from your gallery, pick a cover photo, edit the title if you like, and save straight into the file."
           }
         },
         {
           "@type": "Question",
-          "name": "Does VidTag add a watermark to my videos?",
+          "name": "Does VidTag add a watermark?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Your cover art and metadata save cleanly into the video file with no watermark or logo stamped onto it."
+            "text": "No. Cover art and tags save cleanly into your video with no watermark."
           }
         },
         {
           "@type": "Question",
-          "name": "Does VidTag upload my videos to the cloud?",
+          "name": "Does VidTag work offline?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. VidTag runs 100% offline on your Android phone — there are no uploads, no cloud processing, and no account required."
+            "text": "Yes. Everything runs 100% offline on your phone — no uploads, no cloud, no account."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I edit video titles and other tags as well as cover art?",
+          "name": "Can I edit video titles and tags too?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Alongside setting custom cover art, VidTag lets you edit title, year, and description tags right on your phone."
+            "text": "Yes — edit title, year, description, and cover art in one screen."
           }
         },
         {
@@ -72,37 +72,55 @@
     }
     </script>
     <style>
-      .vt-mobile-only { display: none; }
-      .vt-hero .page-hero-inner { max-width: 1040px; }
-      .vt-hero .section-kicker { margin-inline: auto; }
-      .vt-hero .page-hero-inner > p { margin-inline: auto; }
-      .vt-hero h1 { font-size: clamp(1.5rem, 3.6vw, 2.6rem); line-height: 1.12; text-wrap: balance; }
-      .vt-hero .store-badge.coming-soon .badge-sub,
-      .vt-cta .store-badge.coming-soon .badge-sub { display: inline; }
+      .seo-hero { text-align: center; padding: 40px 20px 44px; }
+      .seo-hero-inner { max-width: 820px; margin: 0 auto; }
+      .seo-brand { display: inline-flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+      .seo-brand img { width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 0 24px var(--gold-glow); }
+      .seo-brand span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
+      .seo-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.85rem); line-height: 1.14; margin: 0 auto 14px; max-width: 720px; text-wrap: balance; }
+      .seo-sub { font-size: 1.06rem; line-height: 1.55; color: var(--muted); max-width: 580px; margin: 0 auto; text-wrap: pretty; }
+      .seo-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px auto 0; max-width: 560px; }
+      .seo-pill { padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 500; color: #f3d97e; background: rgba(212, 175, 55, 0.09); border: 1px solid rgba(212, 175, 55, 0.28); }
+      .seo-hero .store-row, .seo-cta .store-row { justify-content: center; margin-top: 24px; }
+      .store-badge.coming-soon .badge-sub { display: inline; }
+
+      .seo-sec { padding: 44px 20px; text-align: center; border-top: 1px solid var(--hairline); }
+      .seo-sec-inner { max-width: 960px; margin: 0 auto; }
+      .seo-sec h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 auto 24px; text-wrap: balance; }
+
+      .seo-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .seo-card { padding: 24px 20px; border-radius: 18px; background: linear-gradient(165deg, rgba(30, 23, 14, 0.85), rgba(14, 11, 8, 0.92)); border: 1px solid rgba(212, 175, 55, 0.22); text-align: center; }
+      .seo-card h3 { margin: 0 0 8px; font-size: 1.12rem; color: #f5d76e; }
+      .seo-card p { margin: 0; font-size: 0.94rem; line-height: 1.5; color: var(--muted); }
+
+      .seo-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+      .seo-shot { display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .seo-shot img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid rgba(212, 175, 55, 0.28); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55); }
+      .seo-shot p { margin: 12px auto 0; max-width: 250px; font-size: 0.92rem; line-height: 1.45; color: var(--muted); }
+
+      .seo-faq { max-width: 680px; margin: 0 auto; text-align: left; }
+      .seo-faq details { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--hairline); border-radius: 14px; padding: 15px 18px; margin-bottom: 10px; }
+      .seo-faq summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #fff; }
+      .seo-faq details p { margin: 10px 0 0; font-size: 0.93rem; line-height: 1.55; color: var(--muted); }
+
+      .seo-cta { text-align: center; padding: 48px 20px 64px; border-top: 1px solid var(--hairline); }
+      .seo-cta h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin: 0 0 10px; }
+      .seo-cta p { color: var(--muted); margin: 0 auto; max-width: 480px; }
 
       @media (max-width: 767px) {
-        .vt-mobile-only { display: block; }
-        .vt-desktop-only { display: none; }
-
-        .vt-hero .page-hero-inner { padding-block: 24px 44px; }
-        .vt-hero .vt-brandrow { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
-        .vt-brandrow img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 28px var(--gold-glow); }
-        .vt-brandrow span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
-        .vt-hero h1 { font-size: clamp(1.2rem, 6.1vw, 1.9rem); line-height: 1.16; }
-
-        .vt-hero .store-row, .vt-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 20px; }
-        .vt-hero .store-badge, .vt-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
-        .vt-hero .store-badge svg, .vt-cta .store-badge svg { width: 22px; height: 22px; }
-        .vt-hero .store-badge:not(.coming-soon) .badge-sub, .vt-cta .store-badge:not(.coming-soon) .badge-sub { display: none; }
-
-        .vt-hero .vt-phone { margin-top: 30px; }
-        .vt-phone img { display: block; width: min(240px, 64vw); height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px var(--gold-glow); }
+        .seo-hero { padding: 28px 18px 34px; }
+        .seo-sec { padding: 34px 18px; }
+        .seo-cards, .seo-shots { grid-template-columns: 1fr; gap: 18px; }
+        .seo-shot img { max-width: 270px; width: 78vw; }
+        .seo-hero .store-row, .seo-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 320px; margin-inline: auto; }
+        .seo-hero .store-badge, .seo-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
+        .seo-hero .store-badge svg, .seo-cta .store-badge svg { width: 22px; height: 22px; }
+        .seo-hero .store-badge:not(.coming-soon) .badge-sub, .seo-cta .store-badge:not(.coming-soon) .badge-sub { display: none; }
       }
     </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
     <div class="page-stars" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -120,24 +138,21 @@
     </header>
 
     <main id="main">
-      <div class="hero-banner vt-desktop-only">
-        <div class="hero-banner-inner">
-          <picture>
-            <source media="(min-width: 768px)" srcset="../assets/vidtag/vt-banner.webp">
-            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="781" fetchpriority="high" decoding="async" alt="VidTag video tag editor banner — add cover art and title tags to your videos on Android">
-          </picture>
-        </div>
-      </div>
-
-      <section class="page-hero centered vt-hero">
-        <div class="container page-hero-inner">
-          <div class="vt-brandrow vt-mobile-only">
-            <img src="../assets/logos/vidtag.webp" width="160" height="160" alt="" aria-hidden="true">
+      <section class="seo-hero">
+        <div class="seo-hero-inner">
+          <div class="seo-brand">
+            <img src="../assets/logos/vidtag.webp" width="160" height="160" alt="VidTag icon">
             <span>VidTag</span>
           </div>
-          <p class="section-kicker vt-desktop-only">Video Cover Art Editor for Android</p>
-          <h1>Add Cover Art &amp; Titles to Videos on Android in Seconds</h1>
-          <p>Tired of your video library showing random blurry frames instead of proper artwork? VidTag is a fast, clean video tag editor for Android that lets you pick a video, choose a cover photo, edit the title, and save it straight into the file — with no watermark, no account, and 100% offline processing.</p>
+          <h1>Add Cover Art to Videos on Android</h1>
+          <p class="seo-sub">Pick a video, choose a cover photo, edit the title, and save straight into the file. No watermark, works 100% offline.</p>
+
+          <div class="seo-pills" aria-label="Key highlights">
+            <span class="seo-pill">No Watermark</span>
+            <span class="seo-pill">100% Offline</span>
+            <span class="seo-pill">No Account</span>
+            <span class="seo-pill">Free</span>
+          </div>
 
           <div class="store-row" aria-label="Download VidTag">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.tbone.tagreel" target="_blank" rel="noopener">
@@ -151,75 +166,78 @@
               <span class="badge-sub">Coming soon</span>
             </span>
           </div>
-
-          <div class="vt-phone vt-mobile-only">
-            <img src="../assets/vidtag/vt-hero-one-tap.webp" width="923" height="2000" decoding="async" alt="VidTag video tag editor on Android">
-          </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Clean cover art and tags, saved right into your video</h2>
-              <p>You shouldn't need a desktop computer or a bloated video editor just to set a cover image and a clean title on a video file. With VidTag, you can share a video straight from your Android gallery or file manager, pick a cover photo, update the title, year, and description tags, and save in seconds.</p>
-            </section>
-
-            <section>
-              <h2>No watermark. Works 100% offline.</h2>
-              <p>Everything happens locally on your phone — your videos are never uploaded to a server, no internet connection is required, and no watermark is ever stamped onto your file.</p>
-            </section>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="container">
-          <h2 style="text-align:center; margin-bottom:32px;">See it in the app</h2>
-          <div class="screenshot-grid">
-            <div class="screenshot-card">
-              <img src="../assets/vidtag/vt-hero-one-tap.webp" loading="lazy" decoding="async" alt="VidTag video tag editor on Android — One Tap. That's It.">
-              <p>Pick a video and add cover art in seconds</p>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Why VidTag</h2>
+          <div class="seo-cards">
+            <div class="seo-card">
+              <h3>No Watermark</h3>
+              <p>Cover art and titles save cleanly into your video — never stamped with a logo.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/vidtag/vt-easy-reliable.webp" loading="lazy" decoding="async" alt="VidTag metadata editor with title, year, description, and cover art">
-              <p>Edit title, year, description, and cover art in one screen</p>
+            <div class="seo-card">
+              <h3>Works Offline</h3>
+              <p>Runs 100% on your phone with no uploads, no cloud, and no account.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/vidtag/vt-share-to-vidtag.webp" loading="lazy" decoding="async" alt="Share straight to VidTag from your gallery or file manager">
-              <p>Share straight to VidTag from your gallery or file manager</p>
+            <div class="seo-card">
+              <h3>Fast &amp; Simple</h3>
+              <p>Share straight from your gallery, pick a cover photo, and save in seconds.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Frequently asked questions</h2>
+      <section class="seo-sec" id="features">
+        <div class="seo-sec-inner">
+          <h2>See it in the app</h2>
+          <div class="seo-shots">
+            <div class="seo-shot">
+              <img src="../assets/vidtag/vt-hero-one-tap.webp" loading="lazy" decoding="async" alt="VidTag one-tap cover art editor">
+              <p>Add cover art in seconds</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/vidtag/vt-easy-reliable.webp" loading="lazy" decoding="async" alt="VidTag title, year, description, and cover art editor">
+              <p>Edit title, year &amp; cover art</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/vidtag/vt-share-to-vidtag.webp" loading="lazy" decoding="async" alt="Share straight to VidTag from gallery">
+              <p>Share straight from your gallery</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-              <h3>How do I add cover art to a video on Android?</h3>
-              <p>Open VidTag (or share a video straight from your gallery or file manager), pick the photo you want as cover art, optionally edit the title, year, or description metadata, and tap save. VidTag embeds the cover art directly into the video file.</p>
-
-              <h3>Does VidTag add a watermark to my videos?</h3>
-              <p>No. Your cover art and metadata save cleanly into the video file with no watermark or logo stamped onto it.</p>
-
-              <h3>Does VidTag upload my videos to the cloud?</h3>
-              <p>No. VidTag runs 100% offline on your Android phone — there are no uploads, no cloud processing, and no account required.</p>
-
-              <h3>Can I edit video titles and other tags as well as cover art?</h3>
-              <p>Yes. Alongside setting custom cover art, VidTag lets you edit title, year, and description tags right on your phone.</p>
-
-              <h3>Is VidTag free?</h3>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Questions</h2>
+          <div class="seo-faq">
+            <details>
+              <summary>How do I add cover art to a video on Android?</summary>
+              <p>Open VidTag or share a video from your gallery, pick a cover photo, edit the title if you like, and save straight into the file.</p>
+            </details>
+            <details>
+              <summary>Does VidTag add a watermark?</summary>
+              <p>No. Cover art and tags save cleanly into your video with no watermark.</p>
+            </details>
+            <details>
+              <summary>Does VidTag work offline?</summary>
+              <p>Yes — 100% on-device with no uploads, no cloud processing, and no account needed.</p>
+            </details>
+            <details>
+              <summary>Can I edit video titles and tags too?</summary>
+              <p>Yes — edit title, year, description, and cover art in one screen.</p>
+            </details>
+            <details>
+              <summary>Is VidTag free?</summary>
               <p>Yes. VidTag is free to download on Google Play for Android.</p>
-            </section>
-          </article>
+            </details>
+          </div>
         </div>
       </section>
 
-      <section class="pricing-strip vt-cta">
+      <section class="seo-cta">
         <div class="container">
           <h2>Give your videos proper cover art</h2>
           <p>Download VidTag free on Android — no watermark, works offline.</p>

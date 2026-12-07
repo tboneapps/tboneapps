@@ -30,34 +30,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does WebTracker monitor a website for changes?",
+          "name": "How does WebTracker monitor a website?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Paste any URL, give it a name, and pick how many minutes between automatic checks. When the page changes, WebTracker sends an alert with clear New and Removed bullet notes, a screenshot preview, and a full offline copy of the webpage."
+            "text": "Paste any URL, pick your check interval, and get alerts with New & Removed bullet notes, a screenshot preview, and a full offline copy of the page."
           }
         },
         {
           "@type": "Question",
-          "name": "How does WebTracker avoid false alerts from ads?",
+          "name": "How does it avoid false alerts from ads?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "WebTracker includes built-in ad and popup blocking so rotating banners and popups don't trigger false change alerts."
+            "text": "Built-in ad and popup blocking stops rotating banners from triggering false alerts."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I read a changed webpage offline later?",
+          "name": "Can I read changed webpages offline?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Whenever a tracked page updates, WebTracker saves the whole webpage inside the app so you can view that exact snapshot offline even if the live site changes again."
+            "text": "Yes. WebTracker saves the whole webpage inside the app whenever it changes."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need an account to use WebTracker?",
+          "name": "Do I need an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Your tracked URLs, screenshots, and offline archives stay locally on your device with no sign-up required. Optional Google Backup & Restore is available if you switch phones."
+            "text": "No. Everything stays locally on your device, with optional Google Backup & Restore."
           }
         },
         {
@@ -72,36 +72,54 @@
     }
     </script>
     <style>
-      .wt-mobile-only { display: none; }
-      .wt-hero .page-hero-inner { max-width: 1040px; }
-      .wt-hero .section-kicker { margin-inline: auto; }
-      .wt-hero .page-hero-inner > p { margin-inline: auto; }
-      .wt-hero h1 { font-size: clamp(1.5rem, 3.6vw, 2.6rem); line-height: 1.12; text-wrap: balance; }
-      .wt-hero .store-badge.coming-soon .badge-sub,
-      .wt-cta .store-badge.coming-soon .badge-sub { display: inline; }
+      .seo-hero { text-align: center; padding: 40px 20px 44px; }
+      .seo-hero-inner { max-width: 820px; margin: 0 auto; }
+      .seo-brand { display: inline-flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+      .seo-brand img { width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 0 24px var(--gold-glow); }
+      .seo-brand span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
+      .seo-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.85rem); line-height: 1.14; margin: 0 auto 14px; max-width: 720px; text-wrap: balance; }
+      .seo-sub { font-size: 1.06rem; line-height: 1.55; color: var(--muted); max-width: 580px; margin: 0 auto; text-wrap: pretty; }
+      .seo-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px auto 0; max-width: 560px; }
+      .seo-pill { padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 500; color: #f3d97e; background: rgba(212, 175, 55, 0.09); border: 1px solid rgba(212, 175, 55, 0.28); }
+      .seo-hero .store-row, .seo-cta .store-row { justify-content: center; margin-top: 24px; }
+      .store-badge.coming-soon .badge-sub { display: inline; }
+
+      .seo-sec { padding: 44px 20px; text-align: center; border-top: 1px solid var(--hairline); }
+      .seo-sec-inner { max-width: 960px; margin: 0 auto; }
+      .seo-sec h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 auto 24px; text-wrap: balance; }
+
+      .seo-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .seo-card { padding: 24px 20px; border-radius: 18px; background: linear-gradient(165deg, rgba(30, 23, 14, 0.85), rgba(14, 11, 8, 0.92)); border: 1px solid rgba(212, 175, 55, 0.22); text-align: center; }
+      .seo-card h3 { margin: 0 0 8px; font-size: 1.12rem; color: #f5d76e; }
+      .seo-card p { margin: 0; font-size: 0.94rem; line-height: 1.5; color: var(--muted); }
+
+      .seo-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+      .seo-shot { display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .seo-shot img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid rgba(212, 175, 55, 0.28); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55); }
+      .seo-shot p { margin: 12px auto 0; max-width: 250px; font-size: 0.92rem; line-height: 1.45; color: var(--muted); }
+
+      .seo-faq { max-width: 680px; margin: 0 auto; text-align: left; }
+      .seo-faq details { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--hairline); border-radius: 14px; padding: 15px 18px; margin-bottom: 10px; }
+      .seo-faq summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #fff; }
+      .seo-faq details p { margin: 10px 0 0; font-size: 0.93rem; line-height: 1.55; color: var(--muted); }
+
+      .seo-cta { text-align: center; padding: 48px 20px 64px; border-top: 1px solid var(--hairline); }
+      .seo-cta h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin: 0 0 10px; }
+      .seo-cta p { color: var(--muted); margin: 0 auto; max-width: 480px; }
 
       @media (max-width: 767px) {
-        .wt-mobile-only { display: block; }
-        .wt-desktop-only { display: none; }
-
-        .wt-hero .page-hero-inner { padding-block: 24px 44px; }
-        .wt-hero .wt-brandrow { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
-        .wt-brandrow img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 28px var(--gold-glow); }
-        .wt-brandrow span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
-        .wt-hero h1 { font-size: clamp(1.2rem, 6.1vw, 1.9rem); line-height: 1.16; }
-
-        .wt-hero .store-row, .wt-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 20px; }
-        .wt-hero .store-badge, .wt-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
-        .wt-hero .store-badge svg, .wt-cta .store-badge svg { width: 22px; height: 22px; }
-
-        .wt-hero .wt-phone { margin-top: 30px; }
-        .wt-phone img { display: block; width: min(240px, 64vw); height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px var(--gold-glow); }
+        .seo-hero { padding: 28px 18px 34px; }
+        .seo-sec { padding: 34px 18px; }
+        .seo-cards, .seo-shots { grid-template-columns: 1fr; gap: 18px; }
+        .seo-shot img { max-width: 270px; width: 78vw; }
+        .seo-hero .store-row, .seo-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 320px; margin-inline: auto; }
+        .seo-hero .store-badge, .seo-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
+        .seo-hero .store-badge svg, .seo-cta .store-badge svg { width: 22px; height: 22px; }
       }
     </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
     <div class="page-stars" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -119,15 +137,21 @@
     </header>
 
     <main id="main">
-      <section class="page-hero centered wt-hero">
-        <div class="container page-hero-inner">
-          <div class="wt-brandrow wt-mobile-only">
-            <img src="../assets/logos/webtracker.png" width="160" height="160" alt="" aria-hidden="true">
+      <section class="seo-hero">
+        <div class="seo-hero-inner">
+          <div class="seo-brand">
+            <img src="../assets/logos/webtracker.png" width="160" height="160" alt="WebTracker icon">
             <span>WebTracker</span>
           </div>
-          <p class="section-kicker">Website Change Monitor · Coming Soon</p>
-          <h1>Monitor Any Website for Changes on Android — Without Checking Manually</h1>
-          <p>Stop refreshing the same webpage every hour waiting for a restock, price drop, or announcement. WebTracker watches any URL on your chosen schedule and alerts you with clear New &amp; Removed notes, a screenshot preview, built-in ad blocking, and the full webpage saved offline. Coming soon on Google Play.</p>
+          <h1>Website Change Monitor for Android</h1>
+          <p class="seo-sub">Paste any URL, pick your check interval, and get instant alerts with clear New &amp; Removed notes and full offline snapshots. Coming soon.</p>
+
+          <div class="seo-pills" aria-label="Key highlights">
+            <span class="seo-pill">Instant Alerts</span>
+            <span class="seo-pill">Ad &amp; Popup Blocker</span>
+            <span class="seo-pill">Offline Snapshots</span>
+            <span class="seo-pill">Coming Soon</span>
+          </div>
 
           <div class="store-row" aria-label="WebTracker availability">
             <span class="store-badge coming-soon" aria-disabled="true">
@@ -136,79 +160,78 @@
               <span class="badge-sub">Coming soon</span>
             </span>
           </div>
-
-          <div class="wt-phone wt-mobile-only">
-            <img src="../assets/webtracker/wt-home.png" decoding="async" alt="WebTracker homepage showing tracked websites">
-          </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Clear New &amp; Removed notes — without ad noise</h2>
-              <p>Most webpage monitors flood you with false alarms every time a banner ad rotates. WebTracker blocks ads and popups before comparing pages, then summarizes real updates into tidy <strong>New</strong> and <strong>Removed</strong> bullet points alongside a screenshot preview.</p>
-            </section>
-
-            <section>
-              <h2>Full offline snapshots, private on your device</h2>
-              <p>Whenever a tracked webpage changes, WebTracker downloads the entire page inside the app so you can read the exact update offline anytime — even if the live page changes again later. No account is required, and optional Google Backup &amp; Restore keeps your setup safe when you switch phones.</p>
-            </section>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="container">
-          <h2 style="text-align:center; margin-bottom:32px;">See it in the app</h2>
-          <div class="screenshot-grid">
-            <div class="screenshot-card">
-              <img src="../assets/webtracker/wt-home.png" loading="lazy" decoding="async" alt="WebTracker homepage showing tracked websites">
-              <p>Track all your important pages in one clean dashboard</p>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Why WebTracker</h2>
+          <div class="seo-cards">
+            <div class="seo-card">
+              <h3>New &amp; Removed Notes</h3>
+              <p>Clear bullet summaries with a screenshot preview — no digging through raw HTML.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/webtracker/wt-add.png" loading="lazy" decoding="async" alt="Track a webpage screen with URL paste and check interval">
-              <p>Paste any URL and choose how often to check</p>
+            <div class="seo-card">
+              <h3>No Ad Noise</h3>
+              <p>Built-in ad and popup blocking stops rotating banners from causing false alerts.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/webtracker/wt-updates.png" loading="lazy" decoding="async" alt="Clear New and Removed bullet notes with website preview">
-              <p>Clear New &amp; Removed notes with a screenshot preview</p>
-            </div>
-            <div class="screenshot-card">
-              <img src="../assets/webtracker/wt-offline.png" loading="lazy" decoding="async" alt="Full downloaded webpage viewed offline inside WebTracker">
-              <p>Full webpage saved offline inside the app</p>
+            <div class="seo-card">
+              <h3>Full Offline Pages</h3>
+              <p>Saves the whole webpage inside the app so you can read updates anytime. No account needed.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Frequently asked questions</h2>
+      <section class="seo-sec" id="features">
+        <div class="seo-sec-inner">
+          <h2>See it in the app</h2>
+          <div class="seo-shots">
+            <div class="seo-shot">
+              <img src="../assets/webtracker/wt-add.png" loading="lazy" decoding="async" alt="WebTracker add URL and check interval">
+              <p>Paste any URL &amp; set interval</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/webtracker/wt-updates.png" loading="lazy" decoding="async" alt="WebTracker New and Removed notes">
+              <p>Clear New &amp; Removed notes</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/webtracker/wt-offline.png" loading="lazy" decoding="async" alt="WebTracker full offline webpage snapshot">
+              <p>Full webpage saved offline</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-              <h3>How does WebTracker monitor a website for changes?</h3>
-              <p>Paste any URL, give it a name, and pick how many minutes between automatic checks. When the page changes, WebTracker sends an alert with clear New and Removed bullet notes, a screenshot preview, and a full offline copy of the webpage.</p>
-
-              <h3>How does WebTracker avoid false alerts from ads?</h3>
-              <p>WebTracker includes built-in ad and popup blocking so rotating banners and popups don't trigger false change alerts.</p>
-
-              <h3>Can I read a changed webpage offline later?</h3>
-              <p>Yes. Whenever a tracked page updates, WebTracker saves the whole webpage inside the app so you can view that exact snapshot offline even if the live site changes again.</p>
-
-              <h3>Do I need an account to use WebTracker?</h3>
-              <p>No. Your tracked URLs, screenshots, and offline archives stay locally on your device with no sign-up required. Optional Google Backup &amp; Restore is available if you switch phones.</p>
-
-              <h3>When is WebTracker launching?</h3>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Questions</h2>
+          <div class="seo-faq">
+            <details>
+              <summary>How does WebTracker monitor a website?</summary>
+              <p>Paste any URL, pick your check interval, and get alerts with New &amp; Removed bullet notes, a screenshot preview, and a full offline copy.</p>
+            </details>
+            <details>
+              <summary>How does it avoid false alerts from ads?</summary>
+              <p>Built-in ad and popup blocking stops rotating banners from triggering false alerts.</p>
+            </details>
+            <details>
+              <summary>Can I read changed webpages offline?</summary>
+              <p>Yes — WebTracker saves the whole webpage inside the app whenever it changes.</p>
+            </details>
+            <details>
+              <summary>Do I need an account?</summary>
+              <p>No. Everything stays locally on your device, with optional Google Backup &amp; Restore.</p>
+            </details>
+            <details>
+              <summary>When is WebTracker launching?</summary>
               <p>WebTracker is coming soon on Google Play for Android.</p>
-            </section>
-          </article>
+            </details>
+          </div>
         </div>
       </section>
 
-      <section class="pricing-strip wt-cta">
+      <section class="seo-cta">
         <div class="container">
           <h2>WebTracker is Coming Soon</h2>
           <p>Android release on Google Play is on the way.</p>

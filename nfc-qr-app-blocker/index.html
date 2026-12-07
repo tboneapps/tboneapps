@@ -33,7 +33,7 @@
           "name": "How does an NFC or QR code app blocker work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of unlocking your blocked apps with a tap on screen, you assign a physical NFC tag, printed QR code, or barcode as your unlock key. Keep that tag or printout in another room, your car, or with a friend — so turning protection off requires a deliberate physical step."
+            "text": "Assign a physical NFC tag, printed QR code, or barcode as your unlock key and keep it in another room or with a friend so unlocking takes a deliberate step."
           }
         },
         {
@@ -41,23 +41,23 @@
           "name": "Is ProtectMe free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. App blocking on ProtectMe is 100% free with no ads and no accounts. On Windows, optional Website Protection is available separately for £10/year with a 7-day free trial."
+            "text": "Yes. App blocking on ProtectMe is 100% free with no ads and no accounts. Optional Windows Website Protection is £10/year with a 7-day free trial."
           }
         },
         {
           "@type": "Question",
-          "name": "Can ProtectMe block specific apps from accessing the internet?",
+          "name": "Can ProtectMe take specific apps offline?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Alongside blocking apps outright, ProtectMe can take specific apps offline using a local on-device VPN without cutting off the rest of your phone or PC."
+            "text": "Yes. Alongside blocking apps outright, ProtectMe can cut specific apps off from the internet using a local on-device VPN."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ProtectMe protect against being uninstalled in a weak moment?",
+          "name": "Does ProtectMe guard against impulse uninstalls?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. While protection is active, ProtectMe includes anti-tamper protection to guard against being switched off or uninstalled on impulse."
+            "text": "Yes. While protection is active, anti-tamper protection guards against being switched off or uninstalled in a weak moment."
           }
         },
         {
@@ -72,36 +72,54 @@
     }
     </script>
     <style>
-      .pm-mobile-only { display: none; }
-      .pm-hero .page-hero-inner { max-width: 1040px; }
-      .pm-hero .section-kicker { margin-inline: auto; }
-      .pm-hero .page-hero-inner > p { margin-inline: auto; }
-      .pm-hero h1 { font-size: clamp(1.5rem, 3.6vw, 2.6rem); line-height: 1.12; text-wrap: balance; }
-      .pm-hero .store-badge.coming-soon .badge-sub,
-      .pm-cta .store-badge.coming-soon .badge-sub { display: inline; }
+      .seo-hero { text-align: center; padding: 40px 20px 44px; }
+      .seo-hero-inner { max-width: 820px; margin: 0 auto; }
+      .seo-brand { display: inline-flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+      .seo-brand img { width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 0 24px var(--gold-glow); }
+      .seo-brand span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
+      .seo-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.85rem); line-height: 1.14; margin: 0 auto 14px; max-width: 720px; text-wrap: balance; }
+      .seo-sub { font-size: 1.06rem; line-height: 1.55; color: var(--muted); max-width: 580px; margin: 0 auto; text-wrap: pretty; }
+      .seo-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px auto 0; max-width: 560px; }
+      .seo-pill { padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 500; color: #f3d97e; background: rgba(212, 175, 55, 0.09); border: 1px solid rgba(212, 175, 55, 0.28); }
+      .seo-hero .store-row, .seo-cta .store-row { justify-content: center; margin-top: 24px; }
+      .store-badge.coming-soon .badge-sub { display: inline; }
+
+      .seo-sec { padding: 44px 20px; text-align: center; border-top: 1px solid var(--hairline); }
+      .seo-sec-inner { max-width: 960px; margin: 0 auto; }
+      .seo-sec h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 auto 24px; text-wrap: balance; }
+
+      .seo-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .seo-card { padding: 24px 20px; border-radius: 18px; background: linear-gradient(165deg, rgba(30, 23, 14, 0.85), rgba(14, 11, 8, 0.92)); border: 1px solid rgba(212, 175, 55, 0.22); text-align: center; }
+      .seo-card h3 { margin: 0 0 8px; font-size: 1.12rem; color: #f5d76e; }
+      .seo-card p { margin: 0; font-size: 0.94rem; line-height: 1.5; color: var(--muted); }
+
+      .seo-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+      .seo-shot { display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .seo-shot img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid rgba(212, 175, 55, 0.28); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55); }
+      .seo-shot p { margin: 12px auto 0; max-width: 250px; font-size: 0.92rem; line-height: 1.45; color: var(--muted); }
+
+      .seo-faq { max-width: 680px; margin: 0 auto; text-align: left; }
+      .seo-faq details { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--hairline); border-radius: 14px; padding: 15px 18px; margin-bottom: 10px; }
+      .seo-faq summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #fff; }
+      .seo-faq details p { margin: 10px 0 0; font-size: 0.93rem; line-height: 1.55; color: var(--muted); }
+
+      .seo-cta { text-align: center; padding: 48px 20px 64px; border-top: 1px solid var(--hairline); }
+      .seo-cta h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin: 0 0 10px; }
+      .seo-cta p { color: var(--muted); margin: 0 auto; max-width: 480px; }
 
       @media (max-width: 767px) {
-        .pm-mobile-only { display: block; }
-        .pm-desktop-only { display: none; }
-
-        .pm-hero .page-hero-inner { padding-block: 24px 44px; }
-        .pm-hero .pm-brandrow { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
-        .pm-brandrow img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 28px var(--gold-glow); }
-        .pm-brandrow span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
-        .pm-hero h1 { font-size: clamp(1.2rem, 6.1vw, 1.9rem); line-height: 1.16; }
-
-        .pm-hero .store-row, .pm-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 20px; }
-        .pm-hero .store-badge, .pm-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
-        .pm-hero .store-badge svg, .pm-cta .store-badge svg { width: 22px; height: 22px; }
-
-        .pm-hero .pm-phone { margin-top: 30px; }
-        .pm-phone img { display: block; width: min(240px, 64vw); height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px var(--gold-glow); }
+        .seo-hero { padding: 28px 18px 34px; }
+        .seo-sec { padding: 34px 18px; }
+        .seo-cards, .seo-shots { grid-template-columns: 1fr; gap: 18px; }
+        .seo-shot img { max-width: 270px; width: 78vw; }
+        .seo-hero .store-row, .seo-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 320px; margin-inline: auto; }
+        .seo-hero .store-badge, .seo-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
+        .seo-hero .store-badge svg, .seo-cta .store-badge svg { width: 22px; height: 22px; }
       }
     </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
     <div class="page-stars" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -119,15 +137,21 @@
     </header>
 
     <main id="main">
-      <section class="page-hero centered pm-hero">
-        <div class="container page-hero-inner">
-          <div class="pm-brandrow pm-mobile-only">
-            <img src="../assets/logos/protectme.png" width="160" height="160" alt="" aria-hidden="true">
+      <section class="seo-hero">
+        <div class="seo-hero-inner">
+          <div class="seo-brand">
+            <img src="../assets/logos/protectme.png" width="160" height="160" alt="ProtectMe icon">
             <span>ProtectMe</span>
           </div>
-          <p class="section-kicker">NFC &amp; QR App Blocker · Coming Soon</p>
-          <h1>Lock Distracting Apps Behind an NFC Tag, QR Code, or Barcode</h1>
-          <p>Most app blockers fail for one simple reason: the off switch is right there on your screen. ProtectMe is a 100% free app blocker for Android and Windows that locks your rules behind a physical NFC tag, a printed QR code, a barcode, or a password — with anti-tamper protection and 100% on-device privacy. Launching soon.</p>
+          <h1>NFC &amp; QR Code App Blocker</h1>
+          <p class="seo-sub">Lock distracting apps behind a physical NFC tag, QR code, barcode, or password. 100% free, 100% on-device privacy. Coming soon.</p>
+
+          <div class="seo-pills" aria-label="Key highlights">
+            <span class="seo-pill">100% Free</span>
+            <span class="seo-pill">NFC / QR / Barcode</span>
+            <span class="seo-pill">Anti-Tamper</span>
+            <span class="seo-pill">Coming Soon</span>
+          </div>
 
           <div class="store-row" aria-label="ProtectMe availability">
             <span class="store-badge coming-soon" aria-disabled="true">
@@ -141,79 +165,78 @@
               <span class="badge-sub">Coming soon</span>
             </span>
           </div>
+        </div>
+      </section>
 
-          <div class="pm-phone pm-mobile-only">
-            <img src="../assets/protectme/pm-android-1.png" decoding="async" alt="ProtectMe Android app blocker screen">
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Why ProtectMe</h2>
+          <div class="seo-cards">
+            <div class="seo-card">
+              <h3>Physical Unlock Keys</h3>
+              <p>Keep an NFC tag, QR code, or barcode in another room — or let a trusted friend hold the key.</p>
+            </div>
+            <div class="seo-card">
+              <h3>Block or Take Offline</h3>
+              <p>Block apps outright or cut specific apps off from the internet using a local on-device VPN.</p>
+            </div>
+            <div class="seo-card">
+              <h3>100% On-Device Privacy</h3>
+              <p>No accounts, no ads, no tracking. Everything stays locally on your Android or Windows device.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Physical friction beats willpower</h2>
-              <p>When a distracting app is blocked behind a simple toggle, impulse wins. ProtectMe lets you choose a physical unlock key — an NFC tag stuck in another room, a printed QR code or barcode you keep away from your desk, or a password held by a trusted friend or family member. Turning protection off becomes a deliberate choice instead of a reflex.</p>
-            </section>
-
-            <section>
-              <h2>Block apps, take apps offline, and stay private</h2>
-              <p>Choose which apps to block outright, cut specific apps off from the internet using a local on-device VPN, and optionally block Google Search. Everything runs locally on your own device with no accounts, no ads, and no servers collecting your activity. App blocking is 100% free forever.</p>
-            </section>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="container">
-          <h2 style="text-align:center; margin-bottom:32px;">See it in the app</h2>
-          <div class="screenshot-grid">
-            <div class="screenshot-card">
+      <section class="seo-sec" id="features">
+        <div class="seo-sec-inner">
+          <h2>See it in the app</h2>
+          <div class="seo-shots">
+            <div class="seo-shot">
               <img src="../assets/protectme/pm-android-1.png" loading="lazy" decoding="async" alt="ProtectMe Android protection dashboard">
-              <p>Block distracting apps and guard against impulse uninstalls</p>
+              <p>Block distracting apps with anti-tamper</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/protectme/pm-android-2.png" loading="lazy" decoding="async" alt="ProtectMe Android unlock keys — password, QR code, barcode, or NFC tag">
-              <p>Unlock with a password, QR code, barcode, or NFC tag</p>
+            <div class="seo-shot">
+              <img src="../assets/protectme/pm-android-2.png" loading="lazy" decoding="async" alt="ProtectMe unlock keys — password, QR code, barcode, NFC">
+              <p>Unlock via password, QR, barcode, or NFC</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/protectme/pm-android-3.png" loading="lazy" decoding="async" alt="ProtectMe Android offline app controls">
-              <p>Take specific apps offline with a local on-device VPN</p>
-            </div>
-            <div class="screenshot-card">
-              <img src="../assets/protectme/pm-win-protected.jpg" loading="lazy" decoding="async" alt="ProtectMe Windows companion Protected screen">
-              <p>Windows companion with Hold to Protect &amp; schedules</p>
+            <div class="seo-shot">
+              <img src="../assets/protectme/pm-android-3.png" loading="lazy" decoding="async" alt="ProtectMe offline app controls">
+              <p>Take specific apps offline locally</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Frequently asked questions</h2>
-
-              <h3>How does an NFC or QR code app blocker work?</h3>
-              <p>Instead of unlocking your blocked apps with a tap on screen, you assign a physical NFC tag, printed QR code, or barcode as your unlock key. Keep that tag or printout in another room, your car, or with a friend — so turning protection off requires a deliberate physical step.</p>
-
-              <h3>Is ProtectMe free?</h3>
-              <p>Yes. App blocking on ProtectMe is 100% free with no ads and no accounts. On Windows, optional Website Protection is available separately for £10/year with a 7-day free trial.</p>
-
-              <h3>Can ProtectMe block specific apps from accessing the internet?</h3>
-              <p>Yes. Alongside blocking apps outright, ProtectMe can take specific apps offline using a local on-device VPN without cutting off the rest of your phone or PC.</p>
-
-              <h3>Does ProtectMe protect against being uninstalled in a weak moment?</h3>
-              <p>Yes. While protection is active, ProtectMe includes anti-tamper protection to guard against being switched off or uninstalled on impulse.</p>
-
-              <h3>When is ProtectMe launching?</h3>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Questions</h2>
+          <div class="seo-faq">
+            <details>
+              <summary>How does an NFC or QR code app blocker work?</summary>
+              <p>Assign a physical NFC tag, printed QR code, or barcode as your unlock key and keep it in another room or with a friend so unlocking takes a deliberate step.</p>
+            </details>
+            <details>
+              <summary>Is ProtectMe free?</summary>
+              <p>Yes. App blocking is 100% free with no ads and no accounts. Optional Windows Website Protection is £10/year with a 7-day free trial.</p>
+            </details>
+            <details>
+              <summary>Can ProtectMe take specific apps offline?</summary>
+              <p>Yes — using a local on-device VPN without cutting off the rest of your device.</p>
+            </details>
+            <details>
+              <summary>Does ProtectMe guard against impulse uninstalls?</summary>
+              <p>Yes. Anti-tamper protection guards against being switched off or uninstalled while active.</p>
+            </details>
+            <details>
+              <summary>When is ProtectMe launching?</summary>
               <p>ProtectMe is coming soon on Android (Google Play) and Windows.</p>
-            </section>
-          </article>
+            </details>
+          </div>
         </div>
       </section>
 
-      <section class="pricing-strip pm-cta">
+      <section class="seo-cta">
         <div class="container">
           <h2>ProtectMe is Coming Soon</h2>
           <p>100% free app blocking on Android &amp; Windows — launching soon.</p>

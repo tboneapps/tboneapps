@@ -33,74 +33,93 @@
           "name": "What is a whitelist browser?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of trying to maintain a blacklist of millions of distracting or harmful websites, a whitelist browser blocks the entire web by default and only opens the specific domains or individual pages you have approved."
+            "text": "A whitelist browser blocks the entire web by default and only opens the specific domains or exact pages you approve."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I unlock my whitelist early if I change my mind?",
+          "name": "Can I unlock my whitelist early?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not while a Commitment Timer is running. Once you lock your whitelist for minutes, hours, days, months, or years, it cannot be paused, cancelled, or unlocked early — it opens automatically when the time you chose is up."
+            "text": "Not while a Commitment Timer is running. Once started, it cannot be paused, cancelled, or unlocked early."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a friend or parent lock my whitelist instead of a timer?",
+          "name": "Can a friend or parent lock my whitelist?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Friend/Parent Lock lets a trusted person set a password so only they can unlock or edit your whitelist. It works alongside the Commitment Timer."
+            "text": "Yes. Friend/Parent Lock lets a trusted person set a password so only they can unlock or edit your whitelist."
           }
         },
         {
           "@type": "Question",
-          "name": "Can adult websites be whitelisted in Tbone Browser?",
+          "name": "Can adult websites be whitelisted?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Adult and pornography sites are permanently blocked at the core of Tbone Browser — whitelisted or not, timer running or not. There is no toggle to turn adult blocking off."
+            "text": "No. Adult and pornography sites are permanently blocked at the core of Tbone Browser with no toggle to disable it."
           }
         },
         {
           "@type": "Question",
-          "name": "What if I need to look something up on the open web?",
+          "name": "What is Safe Browsing Mode?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Safe Browsing Mode lets you browse the open web without whitelist restrictions while blocking all images, videos, and downloads — and keeping adult sites blocked. It cannot be turned on while a Commitment Timer or Friend/Parent Lock is active."
+            "text": "Safe Browsing Mode opens the web without whitelist restrictions while blocking all images, videos, and downloads — and keeping adult sites blocked. It cannot be switched on while a lock is active."
           }
         }
       ]
     }
     </script>
     <style>
-      .tb-mobile-only { display: none; }
-      .tb-hero .page-hero-inner { max-width: 1040px; }
-      .tb-hero .section-kicker { margin-inline: auto; }
-      .tb-hero .page-hero-inner > p { margin-inline: auto; }
-      .tb-hero h1 { font-size: clamp(1.5rem, 3.6vw, 2.6rem); line-height: 1.12; text-wrap: balance; }
+      .seo-hero { text-align: center; padding: 40px 20px 44px; }
+      .seo-hero-inner { max-width: 820px; margin: 0 auto; }
+      .seo-brand { display: inline-flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+      .seo-brand img { width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 0 24px var(--gold-glow); }
+      .seo-brand span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
+      .seo-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.85rem); line-height: 1.14; margin: 0 auto 14px; max-width: 720px; text-wrap: balance; }
+      .seo-sub { font-size: 1.06rem; line-height: 1.55; color: var(--muted); max-width: 580px; margin: 0 auto; text-wrap: pretty; }
+      .seo-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px auto 0; max-width: 560px; }
+      .seo-pill { padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 500; color: #f3d97e; background: rgba(212, 175, 55, 0.09); border: 1px solid rgba(212, 175, 55, 0.28); }
+      .seo-hero .store-row, .seo-cta .store-row { justify-content: center; margin-top: 24px; }
+
+      .seo-sec { padding: 44px 20px; text-align: center; border-top: 1px solid var(--hairline); }
+      .seo-sec-inner { max-width: 960px; margin: 0 auto; }
+      .seo-sec h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 auto 24px; text-wrap: balance; }
+
+      .seo-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .seo-card { padding: 24px 20px; border-radius: 18px; background: linear-gradient(165deg, rgba(30, 23, 14, 0.85), rgba(14, 11, 8, 0.92)); border: 1px solid rgba(212, 175, 55, 0.22); text-align: center; }
+      .seo-card h3 { margin: 0 0 8px; font-size: 1.12rem; color: #f5d76e; }
+      .seo-card p { margin: 0; font-size: 0.94rem; line-height: 1.5; color: var(--muted); }
+
+      .seo-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+      .seo-shot { display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .seo-shot img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid rgba(212, 175, 55, 0.28); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55); }
+      .seo-shot p { margin: 12px auto 0; max-width: 250px; font-size: 0.92rem; line-height: 1.45; color: var(--muted); }
+
+      .seo-faq { max-width: 680px; margin: 0 auto; text-align: left; }
+      .seo-faq details { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--hairline); border-radius: 14px; padding: 15px 18px; margin-bottom: 10px; }
+      .seo-faq summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #fff; }
+      .seo-faq details p { margin: 10px 0 0; font-size: 0.93rem; line-height: 1.55; color: var(--muted); }
+
+      .seo-cta { text-align: center; padding: 48px 20px 64px; border-top: 1px solid var(--hairline); }
+      .seo-cta h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin: 0 0 10px; }
+      .seo-cta p { color: var(--muted); margin: 0 auto; max-width: 480px; }
 
       @media (max-width: 767px) {
-        .tb-mobile-only { display: block; }
-        .tb-desktop-only { display: none; }
-
-        .tb-hero .page-hero-inner { padding-block: 24px 44px; }
-        .tb-hero .tb-brandrow { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
-        .tb-brandrow img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 28px var(--gold-glow); }
-        .tb-brandrow span { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: #fff; }
-        .tb-hero h1 { font-size: clamp(1.2rem, 6.1vw, 1.9rem); line-height: 1.16; }
-
-        .tb-hero .store-row, .tb-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 20px; }
-        .tb-hero .store-badge, .tb-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
-        .tb-hero .store-badge svg, .tb-cta .store-badge svg { width: 22px; height: 22px; }
-        .tb-hero .store-badge .badge-sub, .tb-cta .store-badge .badge-sub { display: none; }
-
-        .tb-hero .tb-phone { margin-top: 30px; }
-        .tb-phone img { display: block; width: min(240px, 64vw); height: auto; margin: 0 auto; border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px var(--gold-glow); }
+        .seo-hero { padding: 28px 18px 34px; }
+        .seo-sec { padding: 34px 18px; }
+        .seo-cards, .seo-shots { grid-template-columns: 1fr; gap: 18px; }
+        .seo-shot img { max-width: 270px; width: 78vw; }
+        .seo-hero .store-row, .seo-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 320px; margin-inline: auto; }
+        .seo-hero .store-badge, .seo-cta .store-badge { width: auto; height: 48px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
+        .seo-hero .store-badge svg, .seo-cta .store-badge svg { width: 22px; height: 22px; }
+        .seo-hero .store-badge .badge-sub, .seo-cta .store-badge .badge-sub { display: none; }
       }
     </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
     <div class="page-stars" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -118,24 +137,21 @@
     </header>
 
     <main id="main">
-      <div class="hero-banner tb-desktop-only">
-        <div class="hero-banner-inner">
-          <picture>
-            <source media="(min-width: 768px)" srcset="../assets/tbone-browser/tb-hero.webp">
-            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1536" height="1024" fetchpriority="high" decoding="async" alt="Tbone Browser — Simple. Fast. Focused. Whitelist Control and Premium Protection">
-          </picture>
-        </div>
-      </div>
-
-      <section class="page-hero centered tb-hero">
-        <div class="container page-hero-inner">
-          <div class="tb-brandrow tb-mobile-only">
-            <img src="../assets/logos/tbone-browser.webp" width="160" height="160" alt="" aria-hidden="true">
+      <section class="seo-hero">
+        <div class="seo-hero-inner">
+          <div class="seo-brand">
+            <img src="../assets/logos/tbone-browser.webp" width="160" height="160" alt="Tbone Browser icon">
             <span>Tbone Browser</span>
           </div>
-          <p class="section-kicker tb-desktop-only">Whitelist Browser for Android</p>
-          <h1>Whitelist Browser for Android — Only the Sites You Approve</h1>
-          <p>Blacklists always leak — there is always another site, another mirror, or another distraction one tap away. Tbone Browser flips the model: every website is blocked by default except the domains or exact pages you approve. Lock your whitelist with a tamper-resistant Commitment Timer or Friend/Parent Lock, with adult sites permanently blocked.</p>
+          <h1>Whitelist Browser for Android</h1>
+          <p class="seo-sub">Every site blocked by default except the ones you approve — locked with a Commitment Timer, with adult sites permanently blocked.</p>
+
+          <div class="seo-pills" aria-label="Key highlights">
+            <span class="seo-pill">Whitelist Only</span>
+            <span class="seo-pill">Commitment Timer</span>
+            <span class="seo-pill">Friend / Parent Lock</span>
+            <span class="seo-pill">Adult Sites Blocked</span>
+          </div>
 
           <div class="store-row" aria-label="Download Tbone Browser">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.tbone.browser" target="_blank" rel="noopener">
@@ -144,89 +160,81 @@
               <span class="badge-sub">Available now</span>
             </a>
           </div>
-
-          <div class="tb-phone tb-mobile-only">
-            <picture>
-              <source media="(max-width: 767px)" srcset="../assets/tbone-browser/tb-block-whitelist.png">
-              <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" decoding="async" alt="Tbone Browser blocking a website that is not on the whitelist">
-            </picture>
-          </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Why whitelist-only browsing works when blacklists fail</h2>
-              <p>With a normal website blocker, you spend your energy playing whack-a-mole against an endless internet. A whitelist browser removes the temptation completely: if a site isn't on your approved list, it doesn't open. You can approve an entire domain, or use <strong>Whitelist Page Only</strong> to allow a single specific page while keeping the rest of that website closed.</p>
-            </section>
-
-            <section>
-              <h2>Lock in your decision with a Commitment Timer or Friend Lock</h2>
-              <p>Good intentions are easy to override at 11pm. Tbone Browser lets you lock your whitelist with a <strong>Commitment Timer</strong> for minutes, hours, days, months, or years — with no pause, no cancel, and no early unlock. Or hand the key to someone you trust with <strong>Friend/Parent Lock</strong>, so only their password can change your list. And for moments when you need the open web, <strong>Safe Browsing Mode</strong> strips out all images, videos, and downloads while keeping adult sites permanently blocked.</p>
-            </section>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="container">
-          <h2 style="text-align:center; margin-bottom:32px;">See it in the app</h2>
-          <div class="screenshot-grid">
-            <div class="screenshot-card">
-              <img src="../assets/tbone-browser/tb-block-whitelist.png" loading="lazy" decoding="async" alt="Website blocked screen showing Add to Whitelist and Whitelist Page Only options">
-              <p>Block every site by default — approve domains or single pages</p>
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Why Tbone Browser</h2>
+          <div class="seo-cards">
+            <div class="seo-card">
+              <h3>Approve Only What You Need</h3>
+              <p>Allow whole domains or use Whitelist Page Only for a single exact page.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/tbone-browser/tb-commitment-timer.png" loading="lazy" decoding="async" alt="Commitment Timer screen with unit and amount selectors">
-              <p>Commitment Timer holds your whitelist with no early override</p>
+            <div class="seo-card">
+              <h3>No Early Override</h3>
+              <p>Lock your list with a tamper-resistant Commitment Timer or Friend/Parent password.</p>
             </div>
-            <div class="screenshot-card">
-              <img src="../assets/tbone-browser/tb-parent-lock.png" loading="lazy" decoding="async" alt="Friend / Parent Lock screen with Set Password and Lock Now">
-              <p>Friend/Parent Lock lets a trusted person hold the password</p>
-            </div>
-            <div class="screenshot-card">
-              <img src="../assets/tbone-browser/tb-adult-block.png" loading="lazy" decoding="async" alt="Adult content blocked screen with no bypass option">
-              <p>Adult and pornography sites stay permanently blocked</p>
-            </div>
-            <div class="screenshot-card">
-              <img src="../assets/tbone-browser/tb-safe-browsing-action.png" loading="lazy" decoding="async" alt="Safe Browsing Mode with images, videos and downloads blocked">
-              <p>Safe Browsing Mode: open web with no images, video, or downloads</p>
+            <div class="seo-card">
+              <h3>Adult Content Hard Block</h3>
+              <p>Porn sites stay blocked permanently, plus Safe Browsing Mode with no images or video.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container article-layout">
-          <article class="policy-content">
-            <section>
-              <h2>Frequently asked questions</h2>
-
-              <h3>What is a whitelist browser?</h3>
-              <p>Instead of trying to maintain a blacklist of millions of distracting or harmful websites, a whitelist browser blocks the entire web by default and only opens the specific domains or individual pages you have approved.</p>
-
-              <h3>Can I unlock my whitelist early if I change my mind?</h3>
-              <p>Not while a Commitment Timer is running. Once you lock your whitelist for minutes, hours, days, months, or years, it cannot be paused, cancelled, or unlocked early — it opens automatically when the time you chose is up.</p>
-
-              <h3>Can a friend or parent lock my whitelist instead of a timer?</h3>
-              <p>Yes. Friend/Parent Lock lets a trusted person set a password so only they can unlock or edit your whitelist. It works alongside the Commitment Timer.</p>
-
-              <h3>Can adult websites be whitelisted in Tbone Browser?</h3>
-              <p>No. Adult and pornography sites are permanently blocked at the core of Tbone Browser — whitelisted or not, timer running or not. There is no toggle to turn adult blocking off.</p>
-
-              <h3>What if I need to look something up on the open web?</h3>
-              <p>Safe Browsing Mode lets you browse the open web without whitelist restrictions while blocking all images, videos, and downloads — and keeping adult sites blocked. It cannot be turned on while a Commitment Timer or Friend/Parent Lock is active.</p>
-            </section>
-          </article>
+      <section class="seo-sec" id="features">
+        <div class="seo-sec-inner">
+          <h2>See it in the app</h2>
+          <div class="seo-shots">
+            <div class="seo-shot">
+              <img src="../assets/tbone-browser/tb-block-whitelist.png" loading="lazy" decoding="async" alt="Website blocked screen with Add to Whitelist">
+              <p>Unapproved sites blocked on sight</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/tbone-browser/tb-commitment-timer.png" loading="lazy" decoding="async" alt="Commitment Timer screen">
+              <p>Commitment Timer — no early unlock</p>
+            </div>
+            <div class="seo-shot">
+              <img src="../assets/tbone-browser/tb-adult-block.png" loading="lazy" decoding="async" alt="Adult content blocked screen">
+              <p>Adult content permanently blocked</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="pricing-strip tb-cta">
+      <section class="seo-sec">
+        <div class="seo-sec-inner">
+          <h2>Questions</h2>
+          <div class="seo-faq">
+            <details>
+              <summary>What is a whitelist browser?</summary>
+              <p>It blocks the entire web by default and only opens the specific domains or exact pages you approve.</p>
+            </details>
+            <details>
+              <summary>Can I unlock my whitelist early?</summary>
+              <p>Not while a Commitment Timer is running. Once started, it opens automatically when your chosen time is up.</p>
+            </details>
+            <details>
+              <summary>Can a friend or parent lock my whitelist?</summary>
+              <p>Yes. Friend/Parent Lock lets a trusted person set a password so only they can unlock or edit your list.</p>
+            </details>
+            <details>
+              <summary>Can adult websites be whitelisted?</summary>
+              <p>No. Adult and pornography sites are permanently blocked with no toggle to disable it.</p>
+            </details>
+            <details>
+              <summary>What is Safe Browsing Mode?</summary>
+              <p>Open-web browsing with all images, videos, and downloads blocked — and adult sites still blocked. Unavailable while a lock is active.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-cta">
         <div class="container">
           <h2>Browse where you chose to go</h2>
-          <p>Download Tbone Browser on Android and take back control of your browsing.</p>
+          <p>Download Tbone Browser on Google Play for Android.</p>
           <div class="store-row" aria-label="Download Tbone Browser">
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.tbone.browser" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><title>Google Play</title><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
