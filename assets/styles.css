@@ -847,6 +847,7 @@ h3 {
   color: var(--muted);
   font-size: 0.96rem;
   line-height: 1.55;
+  text-wrap: balance;
 }
 
 .app-card-square .button {
