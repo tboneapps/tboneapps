@@ -252,6 +252,24 @@
         background: rgba(255, 255, 255, 0.02);
       }
 
+      .cmp-col-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+      .cmp-col-logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 11px;
+        object-fit: contain;
+        display: block;
+      }
+      .cmp-col-logo-pm {
+        border: 1px solid rgba(212, 175, 55, 0.42);
+        box-shadow: 0 0 18px rgba(212, 175, 55, 0.28);
+      }
+
       .cmp-val {
         display: inline-flex;
         align-items: center;
@@ -411,7 +429,25 @@
         .cmp-table thead th:nth-child(2),
         .cmp-table thead th:nth-child(3) { width: 27%; }
         .cmp-table tbody td:first-child { font-size: 0.85rem; }
-        .cmp-val { font-size: 0.82rem; gap: 4px; flex-wrap: wrap; }
+        .cmp-col-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+      .cmp-col-logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 11px;
+        object-fit: contain;
+        display: block;
+      }
+      .cmp-col-logo-pm {
+        border: 1px solid rgba(212, 175, 55, 0.42);
+        box-shadow: 0 0 18px rgba(212, 175, 55, 0.28);
+      }
+
+      .cmp-val { font-size: 0.82rem; gap: 4px; flex-wrap: wrap; }
         .cmp-limited { font-size: 0.75rem; }
         .cmp-icon { width: 15px; height: 15px; }
         .cmp-cta-btn { width: 100%; max-width: 320px; padding: 14px 20px; }
@@ -496,8 +532,18 @@
               <thead>
                 <tr>
                   <th scope="col">Feature</th>
-                  <th scope="col">ProtectMe</th>
-                  <th scope="col">Brick</th>
+                  <th scope="col">
+                    <div class="cmp-col-head">
+                      <img class="cmp-col-logo cmp-col-logo-pm" src="../assets/logos/protectme.png" width="44" height="44" alt="ProtectMe logo">
+                      <span>ProtectMe</span>
+                    </div>
+                  </th>
+                  <th scope="col">
+                    <div class="cmp-col-head">
+                      <img class="cmp-col-logo" src="../assets/protectme/brick-icon.png" width="44" height="44" alt="Brick device">
+                      <span>Brick</span>
+                    </div>
+                  </th>
                 </tr>
               </thead>
               <tbody>
