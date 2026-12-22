@@ -306,9 +306,12 @@
           padding: 36px 24px;
         }
         .pm-top-banner img { width: 140px; height: 140px; border-radius: 30px; }
-        .pm-hero .store-row, .pm-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 340px; margin-inline: auto; }
-        .pm-hero .store-badge, .pm-cta .store-badge { width: auto; height: 50px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
-        .pm-hero .store-badge svg, .pm-cta .store-badge svg { width: 22px; height: 22px; }
+        .pm-hero .store-row { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 340px; margin-inline: auto; }
+        .pm-hero .store-badge { width: auto; height: 50px; flex-direction: row; gap: 8px; font-size: 0.95rem; }
+        .pm-hero .store-badge svg { width: 22px; height: 22px; }
+        .pm-cta .store-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 340px; margin-inline: auto; }
+        .pm-cta .store-badge { width: 100%; height: auto; aspect-ratio: 1 / 1; flex-direction: column; justify-content: center; gap: 8px; padding: 16px 10px; font-size: 0.95rem; }
+        .pm-cta .store-badge svg { width: 32px; height: 32px; }
       }
     </style>
   </head>
