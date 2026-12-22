@@ -71,6 +71,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tboneapps.com/free-brick-alternative/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tboneapps.com/hmrc-mileage-tracker-android/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
